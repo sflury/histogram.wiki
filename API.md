@@ -20,7 +20,7 @@ scipy 1.4.1</p>
 </dd>
 </dl>
 <dl class="py function">
-<dt class="sig sig-object py" id="histogram.bernoulli_rvs">
+<h2><dt class="sig sig-object py" id="histogram.bernoulli_rvs"></h2>
 <span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">bernoulli_rvs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#bernoulli_rvs"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>bernoulli_rvs</p>
@@ -51,7 +51,7 @@ Bernoulli trials for success probability <cite>p</cite></p>
 </dd></dl>
 
 <dl class="py function">
-<dt class="sig sig-object py" id="histogram.binom_gehrels">
+<h2><dt class="sig sig-object py" id="histogram.binom_gehrels"></h2>
 <span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">binom_gehrels</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_conf</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#binom_gehrels"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>binom_gehrels</p>
@@ -87,7 +87,7 @@ to compute confidence intervals</p>
 </dd></dl>
 
 <dl class="py function">
-<dt class="sig sig-object py" id="histogram.calc_uniform_bins">
+<h2><dt class="sig sig-object py" id="histogram.calc_uniform_bins"></h2>
 <span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">calc_uniform_bins</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bin_conf</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.95</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#calc_uniform_bins"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>calc_uniform_bins</p>
@@ -117,7 +117,7 @@ interval specified according to the normal cumulative distribution function.</p>
 </dd></dl>
 
 <dl class="py function">
-<dt class="sig sig-object py" id="histogram.frac_dist">
+<h2><dt class="sig sig-object py" id="histogram.frac_dist"></h2>
 <span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">frac_dist</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">inds</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_err</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bins</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bin_conf</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.99999</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#frac_dist"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>frac_dist</p>
@@ -155,7 +155,7 @@ expected value of each x within the bin range</p>
 </dd></dl>
 
 <dl class="py function">
-<dt class="sig sig-object py" id="histogram.hist_error">
+<h2><dt class="sig sig-object py" id="histogram.hist_error"></h2>
 <span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">hist_error</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_err</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bins</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#hist_error"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>hist_error</p>
@@ -188,7 +188,7 @@ their uncertainties, and bins.</p>
 </dd></dl>
 
 <dl class="py function">
-<dt class="sig sig-object py" id="histogram.poisson_gehrels">
+<h2><dt class="sig sig-object py" id="histogram.poisson_gehrels"></h2>
 <span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">poisson_gehrels</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_conf</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#poisson_gehrels"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>poisson_gehrels</p>
@@ -221,7 +221,7 @@ to compute confidence intervals</p>
 
 </section>
 
-<h3>Navigation</h3>
+Navigation
 <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current">
 <li class="toctree-l1 current"><a class="current reference internal" href="#">histogram module</a><ul>
