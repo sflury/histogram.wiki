@@ -23,7 +23,7 @@ scipy 1.4.1</p>
 <h3>bernoulli_rvs</h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="histogram.bernoulli_rvs">
-<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">bernoulli_rvs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#bernoulli_rvs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#histogram.bernoulli_rvs" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">bernoulli_rvs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>bernoulli_rvs</p>
 </dd>
