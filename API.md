@@ -10,8 +10,15 @@
 
   </head><body>
             
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
   <section id="module-histogram">
-<span id="histogram-module"></span><h1>histogram module</h1>
+<span id="histogram-module"></span><h1>histogram module<a class="headerlink" href="#module-histogram" title="Link to this heading">¶</a></h1>
 <dl class="simple">
 <dt>dependencies:</dt><dd><p>numpy 1.17.3
 scipy 1.4.1</p>
@@ -19,9 +26,11 @@ scipy 1.4.1</p>
 <dt>author:</dt><dd><p>Sophia Flury 2022.06.07</p>
 </dd>
 </dl>
+
+<h3>bernoulli_rvs</h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="histogram.bernoulli_rvs">
-<h3><span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">bernoulli_rvs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="https://github.com/sflury/histogram/wiki/source#bernoulli_rvs"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt></h3>
+<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">bernoulli_rvs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">p</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/histogram.html#bernoulli_rvs"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#histogram.bernoulli_rvs" title="Link to this definition">¶</a></dt>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>bernoulli_rvs</p>
 </dd>
@@ -30,38 +39,38 @@ success.</p>
 </dd>
 <dt>Arguments:</dt><dd><dl class="field-list simple">
 <dt class="field-odd">p (<em>float</em>)<span class="colon">:</span></dt>
-<dd class="field-odd"><p>probability of success from the Bernoulli trial</p>
+<dd class="field-odd"><p>probability of success from an individual Bernoulli trial</p>
 </dd>
 </dl>
 </dd>
 <dt>Keyword Arguments:</dt><dd><dl class="field-list simple">
 <dt class="field-odd">n_samp (<em>int</em>)<span class="colon">:</span></dt>
-<dd class="field-odd"><p>number of Bernoulli trials</p>
+<dd class="field-odd"><p>number of samples to draw</p>
 </dd>
 </dl>
 </dd>
 <dt>Returns:</dt><dd><dl class="field-list simple">
 <dt class="field-odd">rvs_b (<em>np.ndarray</em>)<span class="colon">:</span></dt>
-<dd class="field-odd"><p>1D array containing <cite>n_samp</cite> random samples of  
-Bernoulli trials for success probability <cite>p</cite></p>
+<dd class="field-odd"><p>1 x n_samp array of Bernoulli variates</p>
 </dd>
 </dl>
 </dd>
 </dl>
 </dd></dl>
 
+<h3>binom_gehrels</h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="histogram.binom_gehrels">
-<h3><span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">binom_gehrels</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_conf</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="https://github.com/sflury/histogram/wiki/source#binom_gehrels"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt></h3>
+<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">binom_gehrels</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_conf</span></span></em><span class="sig-paren">)</span></dt>
 <dd><dl class="simple">
-<dt>Name:</dt><dd><p>binom_gehrels</p>
+<dt>Name</dt><dd><p>binom_gehrels</p>
 </dd>
-<dt>Purpose:</dt><dd><p>Compute the binomial confidence intervals for a binomial distribution for
+<dt>Purpose</dt><dd><p>Compute the binomial confidence intervals for a binomial distribution for
 counts n1 that are some fraction p1 of a total number of counts n=n1+n2
 such that p1 = n1/n. Solves Gehrels (1986) eqns 16 and 17 for lower and
 upper limits on p1 (p_l and p_u, respectively) by root-finding.</p>
 </dd>
-<dt>Arguments:</dt><dd><dl class="field-list simple">
+<dt>Arguments</dt><dd><dl class="field-list simple">
 <dt class="field-odd">n1 (<em>float</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>number of counts of subset of n</p>
 </dd>
@@ -86,28 +95,29 @@ to compute confidence intervals</p>
 </dl>
 </dd></dl>
 
+<h3>calc_uniform_bins</h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="histogram.calc_uniform_bins">
-<h3><span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">calc_uniform_bins</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bin_conf</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.95</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="https://github.com/sflury/histogram/wiki/source#calc_uniform_bins"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt></h3>
+<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">calc_uniform_bins</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bin_conf</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.95</span></span></em><span class="sig-paren">)</span></dt>
 <dd><dl class="simple">
-<dt>Name:</dt><dd><p>calc_uniform_bins</p>
+<dt>Name</dt><dd><p>calc_uniform_bins</p>
 </dd>
-<dt>Purpose:</dt><dd><p>Determine the edges for bins which are uniformly populated at confidence
+<dt>Purpose</dt><dd><p>Determine the edges for bins which are uniformly populated at confidence
 interval specified according to the normal cumulative distribution function.</p>
 </dd>
-<dt>Arguments:</dt><dd><dl class="field-list simple">
+<dt>Arguments</dt><dd><dl class="field-list simple">
 <dt class="field-odd">x (<em>np.ndarray</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>array of measurements</p>
 </dd>
 </dl>
 </dd>
-<dt>Keyword Arguments:</dt><dd><dl class="field-list simple">
+<dt>Keyword Arguments</dt><dd><dl class="field-list simple">
 <dt class="field-odd">conf (<em>float</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>confidence interval for probit function, default is 0.95.</p>
 </dd>
 </dl>
 </dd>
-<dt>Returns:</dt><dd><dl class="field-list simple">
+<dt>Returns</dt><dd><dl class="field-list simple">
 <dt class="field-odd">bins (<em>np.ndarray</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>the bin edges</p>
 </dd>
@@ -116,16 +126,17 @@ interval specified according to the normal cumulative distribution function.</p>
 </dl>
 </dd></dl>
 
+<h3>frac_dist</h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="histogram.frac_dist">
-<h3><span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">frac_dist</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">inds</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_err</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bins</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bin_conf</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.99999</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="https://github.com/sflury/histogram/wiki/source#frac_dist"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt></h3>
+<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">frac_dist</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">inds</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_err</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bins</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bin_conf</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.99999</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n_samp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10000</span></span></em><span class="sig-paren">)</span></dt>
 <dd><dl class="simple">
-<dt>Name:</dt><dd><p>frac_dist</p>
+<dt>Name</dt><dd><p>frac_dist</p>
 </dd>
-<dt>Purpose:</dt><dd><p>Compute the fraction p1 of measurements x which satisfy some criterion and
+<dt>Purpose</dt><dd><p>Compute the fraction p1 of measurements x which satisfy some criterion and
 determine 1-sigma confidence limits following Gehrels (1986).</p>
 </dd>
-<dt>Arguments:</dt><dd><dl class="field-list simple">
+<dt>Arguments</dt><dd><dl class="field-list simple">
 <dt class="field-odd">x (<em>np.ndarray</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>array of measurements</p>
 </dd>
@@ -135,7 +146,7 @@ x by some specified criterion</p>
 </dd>
 </dl>
 </dd>
-<dt>Returns:</dt><dd><dl class="field-list simple">
+<dt>Returns</dt><dd><dl class="field-list simple">
 <dt class="field-odd">p1 (<em>np.ndarray</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>the fraction of x subset in each bin</p>
 </dd>
@@ -154,22 +165,23 @@ expected value of each x within the bin range</p>
 </dl>
 </dd></dl>
 
+<h3>hist_error</h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="histogram.hist_error">
-<h3><span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">hist_error</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_err</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bins</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="https://github.com/sflury/histogram/wiki/source#hist_error"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt></h3>
+<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">hist_error</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_err</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bins</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span></dt>
 <dd><dl class="simple">
-<dt>Name:</dt><dd><p>hist_error</p>
+<dt>Name</dt><dd><p>hist_error</p>
 </dd>
-<dt>Purpose:</dt><dd><p>Compute the “true” histogram with uncertainties given a set of measurements,
+<dt>Purpose</dt><dd><p>Compute the “true” histogram with uncertainties given a set of measurements,
 their uncertainties, and bins.</p>
 </dd>
-<dt>Arguments:</dt><dd><dl class="field-list simple">
+<dt>Arguments</dt><dd><dl class="field-list simple">
 <dt class="field-odd">x (<em>np.ndarray</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>array of measurements</p>
 </dd>
 </dl>
 </dd>
-<dt>Returns:</dt><dd><dl class="field-list simple">
+<dt>Returns</dt><dd><dl class="field-list simple">
 <dt class="field-odd">cts (<em>np.ndarray</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>the “counts” of x in each bin</p>
 </dd>
@@ -187,17 +199,18 @@ their uncertainties, and bins.</p>
 </dl>
 </dd></dl>
 
+<h3>poisson_gehrels</h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="histogram.poisson_gehrels">
-<h3><span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">poisson_gehrels</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_conf</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="https://github.com/sflury/histogram/wiki/source#poisson_gehrels"><span class="viewcode-link"><span class="pre">[source]</span></span></a></dt></h3>
+<span class="sig-prename descclassname"><span class="pre">histogram.</span></span><span class="sig-name descname"><span class="pre">poisson_gehrels</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">p_conf</span></span></em><span class="sig-paren">)</span></dt>
 <dd><dl class="simple">
-<dt>Name:</dt><dd><p>poisson_gehrels</p>
+<dt>Name</dt><dd><p>poisson_gehrels</p>
 </dd>
-<dt>Purpose:</dt><dd><p>Compute the poisson confidence intervals for counts n. Solves Gehrels (1986)
+<dt>Purpose</dt><dd><p>Compute the poisson confidence intervals for counts n. Solves Gehrels (1986)
 eqns 1 and 2 for lower and upper limits on n (p_l and p_u, respectively) by
 root-finding.</p>
 </dd>
-<dt>Arguments:</dt><dd><dl class="field-list simple">
+<dt>Arguments</dt><dd><dl class="field-list simple">
 <dt class="field-odd">n (<em>float</em>)<span class="colon">:</span></dt>
 <dd class="field-odd"><p>total counts</p>
 </dd>
@@ -220,6 +233,12 @@ to compute confidence intervals</p>
 </dd></dl>
 
 </section>
+
+
+          </div>
+          
+        </div>
+      </div>
 
   </body>
 </html>
