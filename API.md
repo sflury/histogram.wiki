@@ -9,16 +9,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9" />
 
   </head><body>
-            
-    <div class="document">
-      <div class="documentwrapper">
-        <div class="bodywrapper">
-          
-
-          <div class="body" role="main">
-            
+                      
   <section id="module-histogram">
-<span id="histogram-module"></span><h1>histogram module<a class="headerlink" href="#module-histogram" title="Link to this heading">¶</a></h1>
+<span id="histogram-module"></span><h1>histogram module</h1>
 <dl class="simple">
 <dt>dependencies:</dt><dd><p>numpy 1.17.3
 scipy 1.4.1</p>
@@ -233,12 +226,5 @@ to compute confidence intervals</p>
 </dd></dl>
 
 </section>
-
-
-          </div>
-          
-        </div>
-      </div>
-
   </body>
 </html>
